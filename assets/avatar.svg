@@ -1,0 +1,49 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="avatarTitle">
+  <title id="avatarTitle">Iniciales AC sobre un fondo geométrico animado, en tonos ámbar y verde azulado</title>
+  <defs>
+    <radialGradient id="bgGrad" cx="30%" cy="25%" r="85%">
+      <stop offset="0%" stop-color="#1E282D"/>
+      <stop offset="100%" stop-color="#0D1315"/>
+    </radialGradient>
+    <linearGradient id="letterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8A33D"/>
+      <stop offset="100%" stop-color="#3FB6A8"/>
+    </linearGradient>
+    <style>
+      .node { animation: pulse 3.4s ease-in-out infinite; transform-origin: center; }
+      .node.n2 { animation-delay: .5s; }
+      .node.n3 { animation-delay: 1s; }
+      .node.n4 { animation-delay: 1.5s; }
+      .path-flow { stroke-dasharray: 6 10; animation: flow 5s linear infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: .55; r: 4.5; }
+        50% { opacity: 1; r: 6.5; }
+      }
+      @keyframes flow {
+        to { stroke-dashoffset: -160; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .node, .path-flow { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <circle cx="200" cy="200" r="200" fill="url(#bgGrad)"/>
+
+  <!-- líneas de "flujo" tipo proceso automatizado, decorativas -->
+  <g fill="none" stroke="#3FB6A8" stroke-opacity=".35" stroke-width="1.5">
+    <path class="path-flow" d="M20,90 C120,60 160,140 240,110 S360,60 390,90"/>
+    <path class="path-flow" d="M15,320 C110,300 150,350 230,330 S350,300 385,325" stroke="#E8A33D" stroke-opacity=".35"/>
+  </g>
+
+  <g fill="#E8A33D" fill-opacity=".8">
+    <circle class="node n1" cx="90" cy="95" r="5"/>
+    <circle class="node n3" cx="310" cy="100" r="5"/>
+  </g>
+  <g fill="#3FB6A8" fill-opacity=".8">
+    <circle class="node n2" cx="330" cy="315" r="5"/>
+    <circle class="node n4" cx="80" cy="310" r="5"/>
+  </g>
+
+  <text x="200" y="238" text-anchor="middle" font-family="'Space Grotesk', 'Trebuchet MS', sans-serif" font-size="140" font-weight="700" fill="url(#letterGrad)">AC</text>
+</svg>
