@@ -8,7 +8,7 @@ forma de contacto y una sección personal.
 
 **Autor:** Agustín Cisneros Poggio
 **GitHub:** https://github.com/aguscp
-**URL publicada (Vercel):** [COMPLETAR luego de publicar el proyecto en Vercel]
+**URL publicada (Vercel):** https://pfo-1-landing-dswf.vercel.app/
 
 ## Decisiones que tomé
 
@@ -16,7 +16,7 @@ forma de contacto y una sección personal.
   —ámbar y verde azulado— que representan mis dos perfiles: automatización
   de datos y desarrollo de software. Los uso de forma consistente en toda la
   landing (tags de habilidades, botones, bordes al hacer hover) para que la
-  paleta cuente algo, no sólo decore.
+  paleta cuente algo y no sólo decore.
 - **Tipografías (Google Fonts):** `Space Grotesk` para títulos, `Inter` para
   texto de cuerpo y `JetBrains Mono` para etiquetas/eyebrows, buscando una
   estética cercana al mundo dev/datos sin perder legibilidad.
@@ -49,9 +49,8 @@ forma de contacto y una sección personal.
 
 ## Declaración de uso de IA
 
-> Esta sección es un requisito transversal de la consigna. La completo con
-> honestidad: usé IA generativa para gran parte del código y la redacción de
-> este proyecto, y detallo abajo cómo.
+Esta sección es un requisito transversal de la consigna. usé IA generativa para 
+gran parte del código y la redacción de este proyecto, y detallo abajo cómo.
 
 - **Herramienta usada:** Claude (Anthropic), a través de la interfaz de
   chat.
@@ -63,30 +62,19 @@ forma de contacto y una sección personal.
   le conté sobre mi trabajo y estudios. También la usé para buscar y
   verificar los links reales a IMDb y Metacritic de mis películas y
   videojuegos favoritos.
-- **Plan utilizado:** [COMPLETAR: gratuito o pago — si es pago, indicar cuál
-  (ej. Claude Pro)].
-- **Experiencia previa con la herramienta:** [COMPLETAR: contá brevemente si
-  ya la habías usado antes, para qué, y qué tan familiarizado/a estás con
-  ella].
+- **Plan utilizado:** Plan gratuito de Claude, modelo sonnet 5.
+- **Experiencia previa con la herramienta:** Ya la había usado antes pero para
+  cosas puntuales. Ayudarme a corregir texto o incluso código, pero más que nada
+  alguna función que no me estaba funcionando correctamente, también para que
+  me saque alguna duda en variados temas, etc.
 - **Qué revisé y adapté con criterio propio:** leí y entendí cada bloque de
   HTML/CSS antes de aceptarlo, ajusté los textos de la presentación y de
   "sobre mí" para que reflejen mi situación real (mi puesto, mis
   herramientas de trabajo, mis estudios), elegí yo mis películas y
   videojuegos favoritos, y detecté y pedí corregir un bug real que encontré
   al probar el menú mobile (el padding del menú desplegable estaba mal
-  calculado y el texto se salía de la pantalla). [COMPLETAR: sumá cualquier
-  otro cambio que hagas vos antes de entregar, por ejemplo si reemplazás el
-  avatar por una foto propia o modificás algún texto].
-
-## Cómo lo desarrollé (para el historial de commits)
-
-Sugerencia de commits atómicos si todavía no empezaste a versionar:
-1. Estructura base HTML semántica.
-2. Estilos y sistema de diseño (variables, tipografía, layout).
-3. Interactividad (menú mobile, formulario) con `script.js`.
-4. Avatar SVG y ajustes de accesibilidad.
-5. Corrección de bugs encontrados al probar responsive.
-6. README y declaración de uso de IA.
+  calculado y el texto se salía de la pantalla). También me ayudo a modificar
+  este mismo archivo README el cual modifique en parte.
 
 ## Estructura del proyecto
 
